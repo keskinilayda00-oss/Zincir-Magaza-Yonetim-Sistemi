@@ -1,32 +1,80 @@
-# Zincir Mağaza Yönetim Sistemi (Java GUI)
+# Chain Store Management System
 
-**Nesne Yönelimli Programlama (OOP)** prensipleri uygulanarak geliştirilen; çok şubeli perakende mağazalarının ürün, stok, personel, satış ve şubeler arası transfer süreçlerini yöneten **Java Swing** tabanlı masaüstü yönetim uygulamasıdır.
+A Java Swing-based desktop application designed to manage the operations of multi-branch retail stores.
 
-## 🚀 Öne Çıkan Modüller
+Developed using **Object-Oriented Programming (OOP)** principles, the application provides centralized management of products, inventory, employees, sales, and inter-branch transfers.
 
-* **Ana Kontrol Paneli (`AnaEkran.java`):** Uygulamanın başlangıç noktası ve tüm yönetim modülleri arasında geçiş sağlayan merkezi grafik arayüz (GUI).
-* **Şube ve Ürün Yönetimi (`Sube.java`, `Urun.java`, `SubePaneli.java`, `UrunPaneli.java`):** Şube tanımlama, ürün kataloğu oluşturma ve stok takibi işlemleri.
-* **Şubeler Arası Transfer (`TransferPaneli.java`):** Mağaza şubeleri arasındaki ürün sevkiyat ve stok aktarım yönetimi.
-* **Satış ve Raporlama (`SatisPaneli.java`, `RaporPaneli.java`):** Günlük satış kayıtlarının oluşturulması ve genel durum raporlarının görüntülenmesi.
-* **Personel Yönetimi (`Personel.java`, `PersonelPaneli.java`):** Şube bazlı çalışan kayıtları ve görev yönetimi.
-* **Merkezi Veri Katmanı (`VeriDeposu.java`):** Uygulama genelindeki nesne koleksiyonlarını yöneten bellek içi veri saklama yapısı.
+## Key Features
 
-## 🛠️ Kullanılan Teknolojiler
+- **Central Dashboard:** Main graphical interface for accessing all management modules.
+- **Branch Management:** Create and manage multiple store branches.
+- **Product & Inventory Management:** Maintain product catalogs and track branch inventory.
+- **Inter-Branch Transfers:** Manage product transfers and stock movements between branches.
+- **Sales Management:** Record daily sales transactions.
+- **Reporting:** Display sales records and general operational reports.
+- **Employee Management:** Maintain employee records and manage branch-based assignments.
 
-* **Programlama Dili:** Java (JDK)
-* **Arayüz Kütüphanesi:** Java Swing / AWT
-* **Mimari Yaklaşım:** Nesne Yönelimli Programlama (OOP)
+## Technologies
 
-## 📂 Proje Yapısı
+| Category | Technologies |
+|---|---|
+| Programming Language | Java |
+| GUI Framework | Java Swing |
+| GUI Components | AWT |
+| Programming Paradigm | Object-Oriented Programming (OOP) |
 
-* `AnaEkran.java` — Uygulamanın başlangıç noktası ve ana menü arayüzü
-* `Urun.java`, `Sube.java`, `Personel.java` — Temel nesne yönelimli (OOP) varlık modelleri
-* `UrunPaneli.java`, `SubePaneli.java`, `PersonelPaneli.java` — CRUD yönetim ekranları
-* `SatisPaneli.java`, `TransferPaneli.java`, `RaporPaneli.java` — İşlem ve raporlama panelleri
-* `VeriDeposu.java` — Uygulama içi veri saklama ve yönetim katmanı
+## Project Structure
 
-## ▶️ Çalıştırma
+| File | Description |
+|---|---|
+| `AnaEkran.java` | Main application window and navigation |
+| `Urun.java` | Product model |
+| `Sube.java` | Branch model |
+| `Personel.java` | Employee model |
+| `UrunPaneli.java` | Product management interface |
+| `SubePaneli.java` | Branch management interface |
+| `PersonelPaneli.java` | Employee management interface |
+| `SatisPaneli.java` | Sales management interface |
+| `TransferPaneli.java` | Inter-branch transfer interface |
+| `RaporPaneli.java` | Reporting interface |
+| `VeriDeposu.java` | In-memory data storage and management |
 
-1. Proje dizininde terminali açın ve Java dosyalarını derleyin:
-   ```bash
-   javac *.java
+## Getting Started
+
+### Requirements
+
+- Java Development Kit (JDK)
+- Java-compatible IDE or terminal
+
+### Compilation
+
+Open a terminal in the project directory and compile the Java source files:
+
+```bash
+javac -encoding UTF-8 *.java
+```
+
+### Running the Application
+
+After successful compilation, run the main application class:
+
+```bash
+java AnaEkran
+```
+
+## Architecture & Design
+
+The application follows object-oriented programming principles by separating core data models, graphical user interfaces, and application-level data management.
+
+The `VeriDeposu` class provides centralized in-memory data storage for the application's object collections.
+
+## Project Scope
+
+This project was developed as an academic software engineering project to practice Java programming, object-oriented design, graphical user interface development, and multi-module application architecture.
+
+---
+
+**Project Type:** Desktop Management Application  
+**Language:** Java  
+**Interface:** Java Swing  
+**Architecture:** Object-Oriented Programming
